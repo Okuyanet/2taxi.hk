@@ -18,8 +18,7 @@ Designed for AI agents to quote, book, coordinate and track Hong Kong taxi journ
     }
   }
 }
-
-----
+```
 # Available Tools
 
 | Tool | Description |
