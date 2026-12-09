@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "hk.2taxi/mcp",
+  "title": "2taxi Hong Kong",
+  "description": "Hong Kong taxi & EV concierge dispatch MCP server by Cecee Limited. Instant HKD metered & charter quotes (with statutory tunnel tolls), Airport Carpark No. 1 pickups, and live CS dispatch.",
+  "version": "3.0.0",
+  "repository": {
+    "url": "https://github.com/Okuyanet/2taxi.hk",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.2taxi.hk/quote"
+    }
+  ]
+}
