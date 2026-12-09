@@ -1,4 +1,4 @@
-<img width="200" height="2268" alt="image" src="https://github.com/user-attachments/assets/f90e511f-4485-4189-a94a-81f822458785" /># 2taxi.hk  — MCP Server 
+# 2taxi.hk  — MCP Server 
 Designed for AI agents to quote, book, coordinate and track Hong Kong taxi journeys on behalf of users. Get instant fare quotes and arrange bookings with licensed taxis through a driver-based dispatch network, backed by live customer-service coordination and booking status updates.
 
 ## Remote Endpoint
@@ -43,3 +43,6 @@ Designed for AI agents to quote, book, coordinate and track Hong Kong taxi journ
 | `wheelchair` | Wheelchair-accessible transport |
 | `ev6` | Families and small groups |
 | `bigbee` | Large luggage loads, airport transfers, and group travel |
+
+License
+MIT License — © Cecee Limited
